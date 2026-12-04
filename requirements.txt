@@ -1,0 +1,8 @@
+chromadb
+pymupdf
+requests
+numpy
+streamlit
+pytesseract      # optional: OCR fallback for scanned pages (also needs the tesseract binary + Pillow)
+Pillow           # optional: only used with OCR
+reportlab        # only for make_note.py

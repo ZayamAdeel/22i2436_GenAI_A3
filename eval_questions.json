@@ -1,0 +1,48 @@
+{
+  "note": "Page numbers are PDF page indices (page 1 = first page of the PDF file), the same numbers the app cites. A retrieved chunk is 'relevant' if its (source, page) is listed.",
+  "in_scope": [
+    {"q": "What are the three sub-domains of Physical AI?",
+     "relevant": [{"source": "Physical_AI.pdf", "pages": [2, 5]}]},
+    {"q": "When was the term Physical AI first introduced?",
+     "relevant": [{"source": "Physical_AI.pdf", "pages": [4]}]},
+    {"q": "What is domain randomization in sim-to-real transfer?",
+     "relevant": [{"source": "Physical_AI.pdf", "pages": [9]}]},
+    {"q": "What is generation-to-physics?",
+     "relevant": [{"source": "Physical_AI.pdf", "pages": [7, 8]}]},
+    {"q": "How does knowledge distillation help transfer policies from simulation to the real world?",
+     "relevant": [{"source": "Physical_AI.pdf", "pages": [10]}]},
+    {"q": "What are the main challenges currently facing Physical AI?",
+     "relevant": [{"source": "Physical_AI.pdf", "pages": [12, 13]}]},
+
+    {"q": "What components make up an LLM agent?",
+     "relevant": [{"source": "LLM_Agent_Security.pdf", "pages": [5, 6]}]},
+    {"q": "What is the perception, thought and action workflow of an LLM agent?",
+     "relevant": [{"source": "LLM_Agent_Security.pdf", "pages": [6]}]},
+    {"q": "What is a prompt injection attack?",
+     "relevant": [{"source": "LLM_Agent_Security.pdf", "pages": [12]}]},
+    {"q": "What is PoisonedRAG and how does knowledge poisoning work?",
+     "relevant": [{"source": "LLM_Agent_Security.pdf", "pages": [14, 15]}]},
+    {"q": "How does the SmoothLLM defense work against jailbreaks?",
+     "relevant": [{"source": "LLM_Agent_Security.pdf", "pages": [23, 24]}]},
+    {"q": "What did SafeAgentBench find about the safety of LLM agents?",
+     "relevant": [{"source": "LLM_Agent_Security.pdf", "pages": [2]}]},
+
+    {"q": "What are Codeware, Neuralware, Promptware and Agentware?",
+     "relevant": [{"source": "FMware_SE_Challenges.pdf", "pages": [2]}]},
+    {"q": "Why is testing FMware difficult?",
+     "relevant": [{"source": "FMware_SE_Challenges.pdf", "pages": [11]}]},
+    {"q": "What is FMArts?",
+     "relevant": [{"source": "FMware_SE_Challenges.pdf", "pages": [1, 4, 11, 12]}]},
+    {"q": "What cognitive architecture patterns are there for FMware?",
+     "relevant": [{"source": "FMware_SE_Challenges.pdf", "pages": [3]}]},
+    {"q": "How long did it take to build the customer support case study?",
+     "relevant": [{"source": "FMware_SE_Challenges.pdf", "pages": [13]}]},
+    {"q": "What is semantic observability?",
+     "relevant": [{"source": "FMware_SE_Challenges.pdf", "pages": [4, 9]}]}
+  ],
+  "out_of_scope": [
+    "What is the capital of France?",
+    "How do I bake sourdough bread?",
+    "Who won the 2022 FIFA World Cup?"
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "mean": {
+    "P@1": 0.0,
+    "P@3": 0.0,
+    "P@5": 0.0
+  },
+  "n_in_scope": 18,
+  "threshold": 0.3,
+  "in_scope_wrongly_refused": 0,
+  "out_of_scope": [
+    {
+      "q": "What is the capital of France?",
+      "top_score": 0.121,
+      "refused": true
+    },
+    {
+      "q": "How do I bake sourdough bread?",
+      "top_score": 0.137,
+      "refused": true
+    },
+    {
+      "q": "Who won the 2022 FIFA World Cup?",
+      "top_score": 0.288,
+      "refused": true
+    }
+  ],
+  "rows": [
+    {
+      "q": "What are the three sub-domains of Physical AI?",
+      "top_score": 0.699,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Physical AI.pdf p.5",
+        "Physical AI.pdf p.3",
+        "Physical AI.pdf p.2",
+        "Physical AI.pdf p.3",
+        "Physical AI.pdf p.5"
+      ]
+    },
+    {
+      "q": "When was the term Physical AI first introduced?",
+      "top_score": 0.737,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Physical AI.pdf p.4",
+        "Physical AI.pdf p.4",
+        "Physical AI.pdf p.3",
+        "Physical AI.pdf p.5",
+        "Physical AI.pdf p.5"
+      ]
+    },
+    {
+      "q": "What is domain randomization in sim-to-real transfer?",
+      "top_score": 0.732,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Physical AI.pdf p.9",
+        "Physical AI.pdf p.17",
+        "Physical AI.pdf p.9",
+        "Physical AI.pdf p.10",
+        "Physical AI.pdf p.9"
+      ]
+    },
+    {
+      "q": "What is generation-to-physics?",
+      "top_score": 0.666,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Physical AI.pdf p.7",
+        "Physical AI.pdf p.7",
+        "Physical AI.pdf p.8",
+        "Physical AI.pdf p.7",
+        "Physical AI.pdf p.8"
+      ]
+    },
+    {
+      "q": "How does knowledge distillation help transfer policies from simulation to the real world?",
+      "top_score": 0.648,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Physical AI.pdf p.10",
+        "LLM Agent Security.pdf p.21",
+        "Physical AI.pdf p.11",
+        "Physical AI.pdf p.13",
+        "Physical AI.pdf p.13"
+      ]
+    },
+    {
+      "q": "What are the main challenges currently facing Physical AI?",
+      "top_score": 0.611,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Physical AI.pdf p.3",
+        "Physical AI.pdf p.5",
+        "Physical AI.pdf p.5",
+        "Physical AI.pdf p.3",
+        "Physical AI.pdf p.13"
+      ]
+    },
+    {
+      "q": "What components make up an LLM agent?",
+      "top_score": 0.769,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "LLM Agent Security.pdf p.5",
+        "LLM Agent Security.pdf p.5",
+        "LLM Agent Security.pdf p.5",
+        "LLM Agent Security.pdf p.5",
+        "LLM Agent Security.pdf p.2"
+      ]
+    },
+    {
+      "q": "What is the perception, thought and action workflow of an LLM agent?",
+      "top_score": 0.854,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "LLM Agent Security.pdf p.6",
+        "LLM Agent Security.pdf p.6",
+        "LLM Agent Security.pdf p.6",
+        "LLM Agent Security.pdf p.2",
+        "LLM Agent Security.pdf p.5"
+      ]
+    },
+    {
+      "q": "What is a prompt injection attack?",
+      "top_score": 0.69,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "LLM Agent Security.pdf p.23",
+        "LLM Agent Security.pdf p.12",
+        "LLM Agent Security.pdf p.23",
+        "LLM Agent Security.pdf p.12",
+        "LLM Agent Security.pdf p.12"
+      ]
+    },
+    {
+      "q": "What is PoisonedRAG and how does knowledge poisoning work?",
+      "top_score": 0.677,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "LLM Agent Security.pdf p.15",
+        "LLM Agent Security.pdf p.15",
+        "LLM Agent Security.pdf p.14",
+        "LLM Agent Security.pdf p.3",
+        "LLM Agent Security.pdf p.16"
+      ]
+    },
+    {
+      "q": "How does the SmoothLLM defense work against jailbreaks?",
+      "top_score": 0.682,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "LLM Agent Security.pdf p.23",
+        "LLM Agent Security.pdf p.12",
+        "LLM Agent Security.pdf p.24",
+        "LLM Agent Security.pdf p.12",
+        "LLM Agent Security.pdf p.2"
+      ]
+    },
+    {
+      "q": "What did SafeAgentBench find about the safety of LLM agents?",
+      "top_score": 0.794,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "LLM Agent Security.pdf p.2",
+        "LLM Agent Security.pdf p.2",
+        "LLM Agent Security.pdf p.2",
+        "LLM Agent Security.pdf p.8",
+        "LLM Agent Security.pdf p.9"
+      ]
+    },
+    {
+      "q": "What are Codeware, Neuralware, Promptware and Agentware?",
+      "top_score": 0.793,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Rethinking software engineering in the era of foundation models.pdf p.2",
+        "Rethinking software engineering in the era of foundation models.pdf p.2",
+        "Rethinking software engineering in the era of foundation models.pdf p.2",
+        "Rethinking software engineering in the era of foundation models.pdf p.2",
+        "Rethinking software engineering in the era of foundation models.pdf p.2"
+      ]
+    },
+    {
+      "q": "Why is testing FMware difficult?",
+      "top_score": 0.732,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Rethinking software engineering in the era of foundation models.pdf p.11",
+        "Rethinking software engineering in the era of foundation models.pdf p.11",
+        "Rethinking software engineering in the era of foundation models.pdf p.14",
+        "Rethinking software engineering in the era of foundation models.pdf p.5",
+        "Rethinking software engineering in the era of foundation models.pdf p.1"
+      ]
+    },
+    {
+      "q": "What is FMArts?",
+      "top_score": 0.613,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Rethinking software engineering in the era of foundation models.pdf p.13",
+        "Rethinking software engineering in the era of foundation models.pdf p.11",
+        "Rethinking software engineering in the era of foundation models.pdf p.11",
+        "Rethinking software engineering in the era of foundation models.pdf p.1",
+        "Rethinking software engineering in the era of foundation models.pdf p.13"
+      ]
+    },
+    {
+      "q": "What cognitive architecture patterns are there for FMware?",
+      "top_score": 0.771,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Rethinking software engineering in the era of foundation models.pdf p.3",
+        "Rethinking software engineering in the era of foundation models.pdf p.3",
+        "Rethinking software engineering in the era of foundation models.pdf p.3",
+        "Rethinking software engineering in the era of foundation models.pdf p.7",
+        "Rethinking software engineering in the era of foundation models.pdf p.4"
+      ]
+    },
+    {
+      "q": "How long did it take to build the customer support case study?",
+      "top_score": 0.399,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Rethinking software engineering in the era of foundation models.pdf p.13",
+        "Rethinking software engineering in the era of foundation models.pdf p.13",
+        "Rethinking software engineering in the era of foundation models.pdf p.14",
+        "Rethinking software engineering in the era of foundation models.pdf p.1",
+        "Rethinking software engineering in the era of foundation models.pdf p.13"
+      ]
+    },
+    {
+      "q": "What is semantic observability?",
+      "top_score": 0.717,
+      "p@1": 0.0,
+      "p@3": 0.0,
+      "p@5": 0.0,
+      "retrieved": [
+        "Rethinking software engineering in the era of foundation models.pdf p.4",
+        "Rethinking software engineering in the era of foundation models.pdf p.4",
+        "Rethinking software engineering in the era of foundation models.pdf p.15",
+        "Rethinking software engineering in the era of foundation models.pdf p.9",
+        "Rethinking software engineering in the era of foundation models.pdf p.9"
+      ]
+    }
+  ]
+}
